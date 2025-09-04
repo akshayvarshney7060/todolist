@@ -36,3 +36,96 @@
     transform: rotate(360deg);
   }
 }
+
+/* App.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.container {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 65%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-right: 10px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+ul {
+  list-style: none;
+  margin-top: 20px;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+li:hover {
+  background: #eef2f7;
+}
+
+input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.strikeThrough {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li span {
+  flex: 1;
+}
+
+li button {
+  background: #dc3545;
+}
+
+li button:hover {
+  background: #a71d2a;
+}
+
+li button:last-child {
+  background: #ffc107;
+  color: #000;
+}
+
+li button:last-child:hover {
+  background: #e0a800;
+}
+
